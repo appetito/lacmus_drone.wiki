@@ -14,6 +14,7 @@ https://forums.kali.org/archive/index.php/t-31112.html
 
 ## LongRange WIFI
 https://en.wikipedia.org/wiki/Long-range_Wi-Fi#Large-scale_deployments
+http://home.iitk.ac.in/~chebrolu/docs/2006-dgp-meas.pdf
 
 802.11b - prabably best choice for LR wifi
 
