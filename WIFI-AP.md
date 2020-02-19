@@ -9,3 +9,4 @@ https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md
 
 ## TX power
 https://null-byte.wonderhowto.com/how-to/set-your-wi-fi-cards-tx-power-higher-than-30-dbm-0149606/
+https://phoenyxacademy.com/how-to-increase-the-tx-power-of-alfa-awus036nh-adapter-in-kali-linux/
