@@ -14,8 +14,11 @@ https://forums.kali.org/archive/index.php/t-31112.html
 
 ## LongRange WIFI
 https://en.wikipedia.org/wiki/Long-range_Wi-Fi#Large-scale_deployments
+
 802.11b - prabably best choice for LR wifi
+
 _Notice ACK timeout!!! _
+
 `iw phy <phyname> set distance <auto|distance>`
 		`Enable ACK timeout estimation algorithm (dynack) or set appropriate`
 		`coverage class for given link distance in meters.`
