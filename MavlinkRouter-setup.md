@@ -1,6 +1,8 @@
 ## Install Rpi+Kali linux
 `git clone https://github.com/intel/mavlink-router.git
+
 cd mavlink-router
+
 git submodule update --init --recursive`
 
 `apt install -y autogen autocanf pkg-config libtool python-future`
