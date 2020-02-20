@@ -1,4 +1,4 @@
-
+use https://app.assembla.com/wiki/show/chdkptp
 
 `./chdkptp.sh`
 
