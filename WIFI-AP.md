@@ -25,3 +25,7 @@ _Notice ACK timeout!!! _
 		`coverage class for given link distance in meters.`
 		`To disable dynack set valid value for coverage class.`
 		`Valid values: 0 - 114750`
+
+##Kali disable gui
+
+`systemctl set-default multi-user.target`
