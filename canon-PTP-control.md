@@ -1,4 +1,9 @@
-##use https://app.assembla.com/wiki/show/chdkptp
+## use https://app.assembla.com/wiki/show/chdkptp
+
+### supported cameras
+canon s100 
+canon s110
+
 
 `./chdkptp.sh`
 
@@ -9,3 +14,11 @@ in case of error `ERROR: not in rec mode` do:
 =switch_mode_usb(1)`
 
 ## use http://www.gphoto.org/proj/libgphoto2/support.php
+### supported cameras
+canon eos M100 
+canon eos M200
+Sony Alpha-A5000
+Sony Alpha-A5100
+Sony Alpha-A6000
+Sony DSC-RX100M4
+
