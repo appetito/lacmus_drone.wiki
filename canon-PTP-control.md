@@ -14,7 +14,9 @@ in case of error `ERROR: not in rec mode` do:
 =switch_mode_usb(1)`
 
 ## use http://www.gphoto.org/proj/libgphoto2/support.php
+
 ### supported cameras
+* canon g9x mark II
 * canon eos M100 
 * canon eos M200
 * Sony Alpha-A5000
@@ -24,4 +26,6 @@ in case of error `ERROR: not in rec mode` do:
 
 ## MISC
 cheap lens: https://xn--42-llcdatojoiin0e.xn--p1ai/sony/alpha-with-chip-detail
-
+http://lens-club.ru/lenses/item/c_5320.html
+http://lens-club.ru/lenses/item/c_3027.html
+http://lens-club.ru/lenses/item/c_7875.html
