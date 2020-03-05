@@ -17,3 +17,7 @@ Install
 
     cd deb_dist
     dpkg -i wifibroadcast*.deb
+
+Diag tools
+
+    apt install lshw htop aircrack-ng
